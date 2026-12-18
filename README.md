@@ -133,3 +133,7 @@ docker compose exec -u www-data web php /var/www/html/bin/moodle list
 3. **Email thật:** Gỡ dịch vụ `mailpit` khỏi `docker-compose.yml` và cấu hình SMTP thật trong **Site administration -> Server -> Email -> Outgoing mail configuration** (hoặc dùng `admin/cli/cfg.php`).
 4. **Sao lưu định kỳ:** Backup database PostgreSQL (`pg_dump`) và thư mục `moodledata/` tự động mỗi ngày.
 5. **Tắt debug:** Đảm bảo không bật chế độ Developer Debug trên môi trường người dùng thật.
+
+## 9. Tài liệu thực hành nghiệp vụ & Presales
+
+- [Hướng dẫn thực hành Moodle LMS cho vị trí Presales / Solution Consultant](docs/presales-moodle-practice-guide.md): Lộ trình ~75 phút tự tay xây dựng khóa học demo (`SCORM`, `Quiz`, `Activity completion`, `Restrict access`, `Grades / Reports`) và rà soát 5 nhóm quản trị trọng yếu trong `Site administration`.
