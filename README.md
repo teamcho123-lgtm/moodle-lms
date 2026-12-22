@@ -137,3 +137,5 @@ docker compose exec -u www-data web php /var/www/html/bin/moodle list
 ## 9. Tài liệu thực hành nghiệp vụ & Presales
 
 - [Hướng dẫn thực hành Moodle LMS cho vị trí Presales / Solution Consultant](docs/presales-moodle-practice-guide.md): Lộ trình ~75 phút tự tay xây dựng khóa học demo (`SCORM`, `Quiz`, `Activity completion`, `Restrict access`, `Grades / Reports`) và rà soát 5 nhóm quản trị trọng yếu trong `Site administration`.
+- [Đề xuất Giải pháp Mẫu (Mini Solution Proposal) & Bộ câu hỏi Khảo sát (Discovery Checklist)](docs/solution-proposal-and-discovery.md): Hồ sơ mẫu Presales cho doanh nghiệp 1.500 nhân sự (kiến trúc triển khai, bảng sizing CCU, lộ trình 8 tuần, Compliance Matrix RFP) và checklist khảo sát 3 tệp khách hàng (*Doanh nghiệp – Trường Đại học – Khối Nhà nước*).
+- [Cẩm nang chuyên sâu SCORM 1.2 vs SCORM 2004 vs xAPI & Articulate Storyline / ActivePresenter](docs/scorm-xapi-authoring-deep-dive.md): Phân tích kỹ thuật, checklist Publish to LMS và 5 lỗi triển khai SCORM kinh điển kèm cách xử lý thực tế.
